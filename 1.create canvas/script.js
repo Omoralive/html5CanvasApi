@@ -34,3 +34,10 @@ c.lineTo(centerX, canvas.height);
 c.strokeStyle = "black";
 c.lineWidth = 2;
 c.stroke();
+//practice
+
+c.beginPath()
+c.arc(centerX,centerY,59,0,Math.PI*2);
+
+c.strokeStyle="black";
+c.stroke()
