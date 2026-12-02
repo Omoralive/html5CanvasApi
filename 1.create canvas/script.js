@@ -81,7 +81,9 @@ c.font = "14px Arial";
 c.textAlign = "center";
 
 // X-axis labels
-for (let x = -10; x <= 10; x++) {
+let maxX = Math.floor(centerX / scale);
+
+for (let x = -maxX; x <= maxX; x++) {
 
     let canvasX = convertX(x);
 
@@ -90,7 +92,9 @@ for (let x = -10; x <= 10; x++) {
 }
 
 // Y-axis labels
-for (let y = -10; y <= 10; y++) {
+let maxY = Math.floor(centerY / scale);
+
+for (let y = -maxY; y <= maxY; y++) {
 
     let canvasY = convertY(y);
 
