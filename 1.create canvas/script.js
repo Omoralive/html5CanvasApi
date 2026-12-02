@@ -36,12 +36,15 @@ c.lineWidth = 2;
 c.stroke();
 
 //using  x y cordinate like math
+
+let scale=20 //scale is used for making graph more look like math graph
+
 function convertX(x) {
-    return centerX + x;
+    return centerX + x*scale;
 }
 
 function convertY(y) {
-    return centerY - y;
+    return centerY - y*scale;
 }
 
 //practice(draw a circle at center)
