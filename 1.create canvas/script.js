@@ -46,11 +46,40 @@ function convertX(x) {
 function convertY(y) {
     return centerY - y*scale;
 }
+//drawing grid lines
+
+//vertical grid lines
+for (let x = 0; x <= canvas.width; x += scale) {
+
+    c.beginPath();
+
+    c.moveTo(x, 0);
+    c.lineTo(x, canvas.height);
+
+    c.strokeStyle = "#b6c8cc";
+    c.lineWidth = 1;
+
+    c.stroke();
+}
+//horizontal grid lines
+
+for (let y = 0; y <= canvas.height; y += scale) {
+
+    c.beginPath();
+
+    c.moveTo(0, y);
+    c.lineTo(canvas.width, y);
+
+    c.strokeStyle = "#b6c8cc";
+    c.lineWidth = 1;
+
+    c.stroke();
+}
 
 //practice(draw a circle at center)
 
 c.beginPath()
-c.arc(convertX(50),convertY(30),59,0,Math.PI*2);
+c.arc(convertX(5),convertY(3),5*scale,0,Math.PI*2);
 
 c.strokeStyle="black";
 c.stroke()
