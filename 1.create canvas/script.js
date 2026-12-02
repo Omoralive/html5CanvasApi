@@ -34,10 +34,20 @@ c.lineTo(centerX, canvas.height);
 c.strokeStyle = "black";
 c.lineWidth = 2;
 c.stroke();
-//practice
+
+//using  x y cordinate like math
+function convertX(x) {
+    return centerX + x;
+}
+
+function convertY(y) {
+    return centerY - y;
+}
+
+//practice(draw a circle at center)
 
 c.beginPath()
-c.arc(centerX,centerY,59,0,Math.PI*2);
+c.arc(convertX(50),convertY(30),59,0,Math.PI*2);
 
 c.strokeStyle="black";
 c.stroke()
